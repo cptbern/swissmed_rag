@@ -1,0 +1,10 @@
+# Query term -> ingredient or salt name stem used by the indexed Swiss information.
+synonyms:
+  aspirin: acetylsalicylicum
+  ass: acetylsalicylicum
+  asa: acetylsalicylicum
+  paracetamol: paracetamolum
+  acetaminophen: paracetamolum
+  nacl: natrii chloridum
+  kochsalz: natrii chloridum
+  novalgin: metamizolum

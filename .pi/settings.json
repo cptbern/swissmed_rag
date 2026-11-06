@@ -1,0 +1,7 @@
+{
+  "defaultTools": ["read", "swissmed_search", "swissmed_profile", "swissmed_basel"],
+  "skills": {
+    "disableGlobalSkills": true,
+    "enabled": ["swissmed"]
+  }
+}

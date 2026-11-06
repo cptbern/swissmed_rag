@@ -1,0 +1,70 @@
+frequencies:
+  very_common:
+    labels:
+      de: [sehr häufig]
+      fr: [très fréquent, très fréquente, très fréquents, très fréquentes]
+      it: [molto comune, molto comuni]
+      en: [very common]
+    definitions: ["≥1/10", ">=1/10", "≥ 1/10", ">= 1/10"]
+  common:
+    labels:
+      de: [häufig]
+      fr: [fréquent, fréquente, fréquents, fréquentes]
+      it: [comune, comuni]
+      en: [common]
+    definitions: ["≥1/100, <1/10", "≥ 1/100, < 1/10", ">=1/100, <1/10"]
+  uncommon:
+    labels:
+      de: [gelegentlich]
+      fr: [peu fréquent, peu fréquente, peu fréquents, peu fréquentes]
+      it: [non comune, non comuni]
+      en: [uncommon]
+    definitions: ["≥1/1'000, <1/100", "≥1/1000, <1/100", "≥ 1/1000, < 1/100"]
+  rare:
+    labels:
+      de: [selten]
+      fr: [rare, rares]
+      it: [raro, rara, rari, rare]
+      en: [rare]
+    definitions: ["≥1/10'000, <1/1'000", "≥1/10000, <1/1000", "≥ 1/10000, < 1/1000"]
+  very_rare:
+    labels:
+      de: [sehr selten]
+      fr: [très rare, très rares]
+      it: [molto raro, molto rara, molto rari, molto rare]
+      en: [very rare]
+    definitions: ["<1/10'000", "<1/10000", "< 1/10000"]
+  not_known:
+    labels:
+      de: [häufigkeit nicht bekannt, häufigkeit unbekannt]
+      fr: [fréquence indéterminée, fréquence inconnue]
+      it: [frequenza non nota, frequenza sconosciuta]
+      en: [frequency not known, frequency unknown]
+    definitions: []
+
+reaction_synonyms:
+  nausea:
+    de: [übelkeit]
+    fr: [nausée, nausées]
+    it: [nausea]
+    en: [nausea]
+  vomiting:
+    de: [erbrechen]
+    fr: [vomissement, vomissements]
+    it: [vomito, vomiti]
+    en: [vomiting, emesis]
+  headache:
+    de: [kopfschmerz, kopfschmerzen]
+    fr: [céphalée, céphalées, mal de tête, maux de tête]
+    it: [cefalea, cefalee, mal di testa]
+    en: [headache, headaches]
+  dizziness:
+    de: [schwindel]
+    fr: [étourdissement, étourdissements, vertige, vertiges]
+    it: [capogiro, capogiri, vertigine, vertigini]
+    en: [dizziness, vertigo]
+  rash:
+    de: [ausschlag, hautausschlag]
+    fr: [éruption cutanée, éruptions cutanées]
+    it: [eruzione cutanea, eruzioni cutanee]
+    en: [rash, skin rash]

@@ -1,0 +1,147 @@
+SSRI:
+  atc: [N06AB]
+  aliases:
+    de: [SSRI, SSRIs, selektive serotonin-wiederaufnahmehemmer, serotonin-wiederaufnahmehemmer]
+    fr: [ISRS, inhibiteurs sélectifs de la recapture de la sérotonine]
+    it: [SSRI, inibitori selettivi della ricaptazione della serotonina]
+    en: [SSRI, SSRIs, selective serotonin reuptake inhibitors]
+SNRI:
+  atc: [N06AX16, N06AX21, N06AX23]
+  aliases:
+    de: [SNRI, SNRIs, serotonin-noradrenalin-wiederaufnahmehemmer]
+    fr: [IRSN, inhibiteurs de la recapture de la sérotonine et de la noradrénaline]
+    it: [IRSN, inibitori della ricaptazione della serotonina e della noradrenalina]
+    en: [SNRI, SNRIs, serotonin-norepinephrine reuptake inhibitors]
+TCA:
+  atc: [N06AA]
+  aliases:
+    de: [TCA, TCAs, trizyklische Antidepressiva]
+    fr: [antidépresseurs tricycliques]
+    it: [antidepressivi triciclici]
+    en: [TCA, TCAs, tricyclic antidepressants]
+MAO inhibitors:
+  atc: [N06AF, N06AG, N04BD]
+  aliases:
+    de: [MAOI, MAO-Hemmer, MAOH, Monoaminoxidasehemmer]
+    fr: [IMAO, inhibiteurs de la monoamine oxydase]
+    it: [IMAO, inibitori delle monoaminossidasi]
+    en: [MAOI, MAO inhibitors]
+NSAID:
+  atc: [M01A, N02BA, B01AC06]
+  aliases:
+    de: [NSAID, NSAIDs, NSAR, nichtsteroidale Antirheumatika]
+    fr: [AINS, anti-inflammatoires non stéroïdiens]
+    it: [FANS, farmaci antinfiammatori non steroidei]
+    en: [NSAID, NSAIDs, non-steroidal anti-inflammatory drugs]
+statins:
+  atc: [C10AA, C10BA]
+  aliases:
+    de: [Statin, Statine, CSE-Hemmer]
+    fr: [statine, statines]
+    it: [statina, statine]
+    en: [statin, statins]
+ACE inhibitors:
+  atc: [C09A, C09B]
+  aliases:
+    de: [ACE-Hemmer, ACE-Inhibitoren]
+    fr: [IECA, inhibiteurs de l'enzyme de conversion]
+    it: [ACE-inibitori, inibitori dell'enzima di conversione]
+    en: [ACE inhibitors, ACE inhibitor]
+ARBs:
+  atc: [C09C, C09D]
+  aliases:
+    de: [Sartane, Angiotensin-Rezeptorblocker]
+    fr: [ARA, antagonistes des récepteurs de l'angiotensine II]
+    it: [sartani, antagonisti del recettore dell'angiotensina]
+    en: [ARB, ARBs, angiotensin receptor blockers]
+beta blockers:
+  atc: [C07]
+  aliases:
+    de: [Betablocker, Beta-Blocker]
+    fr: [bêta-bloquants]
+    it: [beta-bloccanti]
+    en: [beta blockers, beta-blockers]
+diuretics:
+  atc: [C03]
+  aliases:
+    de: [Diuretikum, Diuretika]
+    fr: [diurétique, diurétiques]
+    it: [diuretico, diuretici]
+    en: [diuretic, diuretics]
+PPIs:
+  atc: [A02BC]
+  aliases:
+    de: [PPI, PPIs, Protonenpumpenhemmer]
+    fr: [IPP, inhibiteurs de la pompe à protons]
+    it: [IPP, inibitori della pompa protonica]
+    en: [PPI, PPIs, proton pump inhibitors]
+opioids:
+  atc: [N02A]
+  aliases:
+    de: [Opioid, Opioide]
+    fr: [opioïde, opioïdes]
+    it: [oppioide, oppioidi]
+    en: [opioid, opioids]
+benzodiazepines:
+  atc: [N05BA, N05CD]
+  aliases:
+    de: [Benzodiazepin, Benzodiazepine, Benzos]
+    fr: [benzodiazépine, benzodiazépines]
+    it: [benzodiazepina, benzodiazepine]
+    en: [benzodiazepine, benzodiazepines, benzos]
+oral anticoagulants:
+  atc: [B01AA, B01AE, B01AF]
+  aliases:
+    de: [Antikoagulantien, Antikoagulanzien, DOAK, NOAK]
+    fr: [anticoagulants oraux, AOD]
+    it: [anticoagulanti orali, DOAC]
+    en: [oral anticoagulants, DOAC, DOACs]
+antiplatelets:
+  atc: [B01AC]
+  aliases:
+    de: [Thrombozytenaggregationshemmer]
+    fr: [antiagrégants plaquettaires]
+    it: [antiaggreganti piastrinici]
+    en: [antiplatelets, platelet aggregation inhibitors]
+triptans:
+  atc: [N02CC]
+  aliases:
+    de: [Triptan, Triptane]
+    fr: [triptan, triptans]
+    it: [triptano, triptani]
+    en: [triptan, triptans]
+macrolides:
+  atc: [J01FA]
+  aliases:
+    de: [Makrolid, Makrolide]
+    fr: [macrolide, macrolides]
+    it: [macrolide, macrolidi]
+    en: [macrolide, macrolides]
+fluoroquinolones:
+  atc: [J01MA]
+  aliases:
+    de: [Fluorchinolon, Fluorchinolone]
+    fr: [fluoroquinolone, fluoroquinolones]
+    it: [fluorochinolone, fluorochinoloni]
+    en: [fluoroquinolone, fluoroquinolones]
+azole antifungals:
+  atc: [J02AC, J02AB]
+  aliases:
+    de: [Azol-Antimykotika]
+    fr: [antifongiques azolés]
+    it: [antimicotici azolici]
+    en: [azole antifungals, azoles]
+antiepileptics:
+  atc: [N03A]
+  aliases:
+    de: [Antiepileptikum, Antiepileptika]
+    fr: [antiépileptique, antiépileptiques]
+    it: [antiepilettico, antiepilettici]
+    en: [antiepileptic, antiepileptics]
+antipsychotics:
+  atc: [N05AA, N05AB, N05AC, N05AD, N05AE, N05AF, N05AH, N05AL, N05AX]
+  aliases:
+    de: [Antipsychotikum, Antipsychotika, Neuroleptikum, Neuroleptika]
+    fr: [antipsychotique, antipsychotiques, neuroleptique, neuroleptiques]
+    it: [antipsicotico, antipsicotici, neurolettico, neurolettici]
+    en: [antipsychotic, antipsychotics, neuroleptic, neuroleptics]
