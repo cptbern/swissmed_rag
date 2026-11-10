@@ -3,6 +3,7 @@ import itertools
 import json
 import re
 from dataclasses import dataclass
+from pathlib import Path
 
 import requests
 
@@ -12,18 +13,15 @@ from .search import Searcher
 CHAT_MODEL = "qwen3:30b-a3b"
 OLLAMA = "http://localhost:11434"
 
-SYSTEM = """Du bist ein Assistent für Arzneimittelsicherheit und beantwortest Fragen ausschliesslich anhand der \
-nummerierten Auszüge aus Schweizer Fachinformationen (Swissmedic/AIPS), die dir gegeben werden.
-Regeln:
-- Verwende nur Informationen aus den Auszügen. Kein eigenes Wissen, keine Vermutungen.
-- Belege jede Aussage mit der Nummer des Auszugs in eckigen Klammern, z.B. [2].
-- Wenn die Auszüge keine Information enthalten, schreibe ausdrücklich: "In den vorliegenden Fachinformationen \
-nicht gefunden." Fehlende Erwähnung ist kein Beweis für Sicherheit.
-- Gib bei Häufigkeiten die Angabe aus dem Text wörtlich wieder (z.B. «Häufig (≥1/100, <1/10)»).
-- Bei Interaktionen: beschreibe pro Wirkstoffpaar Art, Schweregrad/Empfehlung (z.B. Kontraindikation, Dosisanpassung, \
-Monitoring) gemäss Text.
-- Antworte in der Sprache der Frage. Sei knapp und strukturiert.
-- Schliesse mit: «Informationsquelle sind die Fachinformationen; ersetzt keine klinische Beurteilung.»"""
+def _load_system_prompt():
+    prompt_file = Path(__file__).resolve().parents[1] / "SWISSMEDRAG.md"
+    prompt = prompt_file.read_text(encoding="utf-8").strip()
+    if not prompt:
+        raise ValueError(f"System prompt is empty in {prompt_file}")
+    return prompt
+
+
+SYSTEM = _load_system_prompt()
 
 INTENTS = [
     ("interaction", r"interag|interact|interakt|wechselwirk|zusammen|gleichzeitig|kombin|concomit|together|combin|ensemble|"

@@ -1,6 +1,6 @@
 import json
 
-from swissmed_rag.ask import ask, detect_intent
+from swissmed_rag.ask import SYSTEM, ask, detect_intent
 from swissmed_rag.lexicon import Lexicon, head_word, same_word
 from swissmed_rag.manifest import Doc
 from swissmed_rag.store import connect, sync_manifest
@@ -60,11 +60,14 @@ def test_ask_interaction(tmp_path):
     db = make(tmp_path)
     seen = {}
     ans, thinking, ev, drugs, intent = ask(
-        db, "Interagieren ibuprofen, Aspirin cardio und Lithium?", chat=lambda s, u: seen.setdefault("p", u) and "ok")
+        db, "Interagieren ibuprofen, Aspirin cardio und Lithium?",
+        chat=lambda s, u: (seen.update(system=s, prompt=u) or "ok"))
     assert intent == "interaction" and ans == "ok"
+    assert seen["system"] == SYSTEM
+    assert "Answer clinical and pharmacological questions conservatively" in seen["system"]
     products = {e.product for e in ev}
     assert {"Lithiofor®", "Brufen® 400", "Aspirin® Cardio 100"} <= products
-    assert "Lithiumspiegel" in seen["p"]
+    assert "Lithiumspiegel" in seen["prompt"]
 
 
 def test_ask_class_interaction(tmp_path):
